@@ -1,0 +1,8 @@
+1.python -m venv myvenv
+2..\myvenv\Scripts\activate
+3.pip install django
+4.pip install mysql
+5.pip install mysql-connector-python
+django-admin starproject SQLProject .
+python manage.py startapp
+python manage.py startapp studentDB
